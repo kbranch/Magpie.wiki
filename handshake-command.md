@@ -9,6 +9,8 @@ Valid features:
 * `gps` - Whether Link's coordinates and map should be reported
 * `gfx` - Whether the name of the active graphics pack should be extracted from the ROM and reported
 
+Direction: Magpie -> autotracker
+
 Example:
 ```
 {
