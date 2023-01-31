@@ -8,6 +8,7 @@ Example:
 ```
 {
    "type":"rom",
-   "rom":"{base64}"
+   "rom":"{base64}",
+   "version":"1.0"
 }
 ```
