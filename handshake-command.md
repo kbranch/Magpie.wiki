@@ -21,6 +21,7 @@ Example:
       "settings",
       "gps",
       "gfx"
-   ]
+   ],
+   "version":"1.0"
 }
 ```
