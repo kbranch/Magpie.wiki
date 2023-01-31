@@ -7,7 +7,7 @@ Direction: autotracker -> Magpie
 * `diff` - Whether the quantities listed should be added to or replace current inventory values
 * `items` - A list of items and their quantities
    * `qty` - The value to either add or set this item to, depending on `diff`. When `diff` is `true`, negative numbers indicate that an item has been lost, e.g. via save scumming
-   * `id` - The ID of the item, according to LADXR's source. Current valid values:
+   * `id` - The ID of the item, according to LADXR's source
       * `BOMB`
       * `BOW`
       * `HOOKSHOT`
