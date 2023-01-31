@@ -2,6 +2,8 @@ Magpie can communicate with an external autotracker via JSON sent over WebSocket
 
 All messages include a `type` property that indicates the purpose of the message as well as a `version` property.
 
+All commands are optional, pick and choose what you want to support.
+
 Once connected, Magpie will immediately send a `handshake` message.
 
 Messages from Magpie to autotracker:
