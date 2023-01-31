@@ -4,6 +4,8 @@ The ROM is used to extract a spoiler log, entrance mapping, randomizer settings,
 
 Magpie will prompt the user to select the ROM they're playing after it receives a `romAck` command.
 
+Direction: Magpie -> autotracker
+
 Example:
 ```
 {
