@@ -1,6 +1,8 @@
 The `item` command contains information about which inventory items have been collected. It can either be differential or a complete list.
 
-Properties:
+Direction: autotracker -> Magpie
+
+### Properties
 * `refresh` - Whether Magpie should refresh the UI immediately after receipt. Generally disabled for performance when sending multiple commands back to back
 * `diff` - Whether the quantities listed should be added to or replace current inventory values
 * `items` - A list of items and their quantities
