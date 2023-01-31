@@ -6,7 +6,10 @@ Magpie will prompt the user to select the ROM they're playing after it receives 
 
 Direction: Magpie -> autotracker
 
-Example:
+### Properties
+* `rom` - A base64 encoded string representing the full binary contents of the active ROM file
+
+### Example
 ```
 {
    "type":"rom",
