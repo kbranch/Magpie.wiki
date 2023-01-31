@@ -4,7 +4,7 @@ On receipt, Magpie will prompt the user to select the ROM they are playing, then
 
 Direction: autotracker -> Magpie
 
-Example:
+### Example
 ```
 {
    "type":"romRequest",
