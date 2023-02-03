@@ -1,7 +1,5 @@
 Magpie can communicate with an external autotracker via JSON sent over WebSockets. When autotracking is enabled, the page polls for a server at `ws://127.0.0.1:17026/` (or optionally another IP configured in the settings).
 
-Current protocol version: `1.1`
-
 All messages include a `type` property that indicates the purpose of the message.
 
 All commands are optional, pick and choose what you want to support.
@@ -25,3 +23,10 @@ Messages from autotracker to Magpie:
 * [[spoiler|spoiler command]] - The ROM's JSON spoiler log
 * [[gfx|gfx command]] - The name of the active graphics pack
 * [[refresh|refresh command]] - Tells Magpie to refresh the UI, usually after sending multiple other messages back to back
+
+Current protocol version: `1.1`
+
+### Changes in `1.1`
+* Added the handshAck command
+* Added the sendFull command
+* Only the handshake and handshAck commands include the protocol version now
