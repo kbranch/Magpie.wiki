@@ -6,6 +6,5 @@ Direction: autotracker -> Magpie
 ```
 {
    "type":"refresh",
-   "version":"1.0"
 }
 ```
