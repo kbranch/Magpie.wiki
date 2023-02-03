@@ -13,7 +13,6 @@ Direction: autotracker -> Magpie
 {
    "type":"entrance",
    "refresh":true,
-   "version":"1.0",
    "diff":true,
    "entranceMap":{
       "d8":"d8",
