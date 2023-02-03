@@ -115,7 +115,6 @@ Found an additional power bracelet:
 {
    "type":"item",
    "refresh":true,
-   "version":"1.0",
    "diff":true,
    "items":[
       {
@@ -131,7 +130,6 @@ Full inventory contents:
 {
    "type":"item",
    "refresh":false,
-   "version":"1.0",
    "diff":false,
    "items":[
       {
