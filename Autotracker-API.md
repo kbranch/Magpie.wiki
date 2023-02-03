@@ -1,5 +1,7 @@
 Magpie can communicate with an external autotracker via JSON sent over WebSockets. When autotracking is enabled, the page polls for a server at `ws://127.0.0.1:17026/` (or optionally another IP configured in the settings).
 
+Current protocol version: `1.1`
+
 All messages include a `type` property that indicates the purpose of the message.
 
 All commands are optional, pick and choose what you want to support.
