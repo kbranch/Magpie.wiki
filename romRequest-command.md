@@ -8,6 +8,5 @@ Direction: autotracker -> Magpie
 ```
 {
    "type":"romRequest",
-   "version":"1.0"
 }
 ```
