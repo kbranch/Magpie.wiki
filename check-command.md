@@ -16,7 +16,6 @@ A single check has newly been checked:
 {
    "type":"check",
    "refresh":true,
-   "version":"1.0",
    "diff":true,
    "checks":[
       {
@@ -32,7 +31,6 @@ Full check status:
 {
    "type":"check",
    "refresh":false,
-   "version":"1.0",
    "diff":false,
    "checks":[
       {
