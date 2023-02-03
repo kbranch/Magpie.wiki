@@ -13,7 +13,6 @@ Direction: autotracker -> Magpie
 {
    "type":"location",
    "refresh":true,
-   "version":"1.0",
    "room":"0xB1",
    "x":8,
    "y":2
