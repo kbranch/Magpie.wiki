@@ -1,16 +1,18 @@
 Magpie can communicate with an external autotracker via JSON sent over WebSockets. When autotracking is enabled, the page polls for a server at `ws://127.0.0.1:17026/` (or optionally another IP configured in the settings).
 
-All messages include a `type` property that indicates the purpose of the message as well as a `version` property.
+All messages include a `type` property that indicates the purpose of the message.
 
 All commands are optional, pick and choose what you want to support.
 
 Once connected, Magpie will immediately send a `handshake` message.
 
 Messages from Magpie to autotracker:
-* [[handshake|handshake command]] - Includes which autotracking features the user has enabled
+* [[handshake|handshake command]] - Includes which autotracking features the user has enabled and protocol version
+* [[sendFull|sendFull command]] - Requests that the autotracker resend everything
 * [[rom|rom command]] - The entire ROM the user is playing, base64 encoded
 
 Messages from autotracker to Magpie:
+* [[handshAck|handshAck command]] - Acknowledgement of the handshake command
 * [[item|item command]] - Owned inventory items
 * [[check|check command]] - Which checks have been checked
 * [[entrance|entrance command]] - How entrances are mapped
