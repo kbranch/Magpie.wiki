@@ -27,7 +27,6 @@ Direction: autotracker -> Magpie
 ```
 {
    "type":"gfx",
-   "version":"1.0",
    "gfx":"Rooster"
 }
 ```
