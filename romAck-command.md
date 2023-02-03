@@ -6,6 +6,5 @@ Direction: autotracker -> Magpie
 ```
 {
    "type":"romAck",
-   "version":"1.0"
 }
 ```
