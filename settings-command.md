@@ -9,7 +9,6 @@ Direction: autotracker -> Magpie
 ```
 {
    "type":"settings",
-   "version":"1.0",
    "settings":"hsHTWRDLrEsqQalcRooster.bin>Mr"
 }
 ```
