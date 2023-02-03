@@ -14,6 +14,5 @@ Direction: Magpie -> autotracker
 {
    "type":"rom",
    "rom":"some base64 data",
-   "version":"1.0"
 }
 ```
