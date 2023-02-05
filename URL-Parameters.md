@@ -7,6 +7,10 @@ e.g. `https://magpietracker.us/?flag_logic=hell`
 
 See [LADXR's source](https://github.com/daid/LADXR/blob/master/settings.py) for valid flags and their values.
 
+Settings short strings can be passed with the `shortString` parameter.
+
+e.g. `https://magpietracker.us/?shortString=%23hsHTWRrl`
+
 ### Magpie Settings
 Setting names are prefixed with `setting_`.
 
