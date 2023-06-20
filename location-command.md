@@ -16,6 +16,7 @@ Direction: autotracker -> Magpie
    "refresh":true,
    "room":"0xB1",
    "x":8,
-   "y":2
+   "y":2,
+   "drawFine":true
 }
 ```
