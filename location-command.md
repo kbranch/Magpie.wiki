@@ -7,6 +7,7 @@ Direction: autotracker -> Magpie
 * `room` - The ID of the room that Link is currently in. Should match the room IDs listed on [Artemis251](http://artemis251.fobby.net/zelda/)'s awesome [map collection](http://artemis251.fobby.net/zelda/maps/maps.php)
 * `x` - The tile (16px wide) Link is standing on, from the left edge
 * `y` - The tile (16px high) Link is standing on, from the top edge
+* `drawFine` - Whether the tile coordinates should be used when calculating Link's position. Added for backwards compatibility in v1.11.
 
 ### Example
 ```
