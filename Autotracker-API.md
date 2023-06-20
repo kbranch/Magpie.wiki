@@ -24,9 +24,12 @@ Messages from autotracker to Magpie:
 * [[gfx|gfx command]] - The name of the active graphics pack
 * [[refresh|refresh command]] - Tells Magpie to refresh the UI, usually after sending multiple other messages back to back
 
-Current protocol version: `1.1`
+Current protocol version: `1.11`
+
+### Changes in `1.11`
+* Added the `drawFine` parameter to the `location` command
 
 ### Changes in `1.1`
-* Added the handshAck command
-* Added the sendFull command
-* Only the handshake and handshAck commands include the protocol version now
+* Added the `handshAck` command
+* Added the `sendFull` command
+* Only the `handshake` and `handshAck` commands include the protocol version now
