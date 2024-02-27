@@ -23,8 +23,16 @@ Messages from autotracker to Magpie:
 * [[spoiler|spoiler command]] - The ROM's JSON spoiler log
 * [[gfx|gfx command]] - The name of the active graphics pack
 * [[refresh|refresh command]] - Tells Magpie to refresh the UI, usually after sending multiple other messages back to back
+* [[alert|alert command]] - Sends Magpie a message to show to the user
 
-Current protocol version: `1.2`
+Current protocol version: `1.31`
+
+### Changes in `1.31`
+* Added the `alert` command from the autotracker
+
+### Changes in `1.3`
+* ER now includes `:inside` versions of all entrances
+* Added a `name` parameter to the `handshAck` command
 
 ### Changes in `1.2`
 * Added the `flags` parameter to the `handshake` command
