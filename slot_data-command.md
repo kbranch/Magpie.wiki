@@ -9,6 +9,6 @@ Direction: autotracker -> Magpie
 ```
 {
    "type":"slot_data",
-   "slot_data":{'logic': 1, 'tradequest': 1, 'rooster': 1, 'experimental_dungeon_shuffle': 0, 'experimental_entrance_shuffle': 0, 'goal': 1, 'instrument_count': 8, 'link_palette': -1, 'warp_improvements': 0, 'additional_warp_points': 0, 'trendy_game': 1, 'gfxmod': 'Link', 'palette': 0, 'text_shuffle': 1, 'shuffle_nightmare_keys': 3, 'shuffle_small_keys': 3, 'shuffle_maps': 3, 'shuffle_compasses': 3, 'shuffle_stone_beaks': 3, 'music': 0, 'shuffle_instruments': 3, 'music_change_condition': 1, 'nag_messages': 0, 'ap_title_screen': 1, 'boots_controls': 0}
+   "slot_data":{'instrument_count': 8, 'logic': 'normal', 'tradequest': 'true', 'rooster': 'true', 'experimental_dungeon_shuffle': 'false', 'experimental_entrance_shuffle': 'none', 'goal': 'instruments', 'trendy_game': 'normal', 'gfxmod': 'Link', 'shuffle_nightmare_keys': 'any_world', 'shuffle_small_keys': 'any_world', 'shuffle_maps': 'any_world', 'shuffle_compasses': 'any_world', 'shuffle_stone_beaks': 'any_world', 'shuffle_instruments': 'any_world', 'nag_messages': 'false'}
 }
 ```
