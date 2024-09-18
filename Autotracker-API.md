@@ -24,6 +24,7 @@ Messages from autotracker to Magpie:
 * [[gfx|gfx command]] - The name of the active graphics pack
 * [[refresh|refresh command]] - Tells Magpie to refresh the UI, usually after sending multiple other messages back to back
 * [[alert|alert command]] - Sends Magpie a message to show to the user
+* [[slot_data|slot_data command]] - Sends Magpie the contents of Archipelago's slot_data, unprocessed
 
 Current protocol version: `1.31`
 
