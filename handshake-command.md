@@ -11,7 +11,9 @@ Direction: Magpie -> autotracker
   * `settings` - Whether the settings short string should be extracted from the ROM and sent back
   * `gps` - Whether Link's coordinates and map should be reported
   * `gfx` - Whether the name of the active graphics pack should be extracted from the ROM and reported
-  * `flags` - A dictionary of LADXR settings and their values
+* `flags` - A dictionary of LADXR settings and their values
+* `version` - The autotracker protocol version that Magpie is using
+* `name` - The name of the server software (Magpie)
 
 ### Example
 ```
@@ -59,6 +61,7 @@ Direction: Magpie -> autotracker
       "nagmessages": false,
       "gfxmod": ""
    },
-   "version":"1.1"
+   "version":"1.1",
+   "name": "magpie"
 }
 ```
